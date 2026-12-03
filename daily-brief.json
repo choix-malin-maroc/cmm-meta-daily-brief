@@ -2,9 +2,9 @@
   "ok": true,
   "feed_version": "CMM_GITHUB_DAILY_BRIEF_V1",
   "source": "cmm-meta-monitor",
-  "report_date": "2026-12-01",
-  "generated_at": "2026-12-02T07:52:26.869Z",
-  "published_at": "2026-12-02T07:52:26.934207+00:00",
+  "report_date": "2026-12-02",
+  "generated_at": "2026-12-03T04:58:29.528Z",
+  "published_at": "2026-12-03T04:58:29.773289+00:00",
   "source_health": {
     "worker_ok": true,
     "daily_brief_ok": true
